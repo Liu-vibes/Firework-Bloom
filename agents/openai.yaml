@@ -1,4 +1,4 @@
 interface:
   display_name: "Firework Bloom"
-  short_description: "在 Windows 桌面和三只小猫一起放烟花，看金色火星绽出「羊」字"
-  default_prompt: "用 $firework-bloom 启动桌宠，先让小猫放一轮「羊」字烟花。"
+  short_description: "和三只小猫在 Windows 桌面放烟花，把名字和祝福送上天空"
+  default_prompt: "用 $firework-bloom 启动桌宠，先让小猫放一轮「金柳满天」。"
